@@ -1,0 +1,21 @@
+{
+  "name": "my-turborepo",
+  "private": true,
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev db:studio",
+    "lint": "turbo run lint",
+    "format": "turbo run format",
+    "check-types": "turbo run check-types",
+    "fix": "turbo run fix"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.4.16",
+    "turbo": "^2.9.16",
+    "typescript": "6.0.3"
+  },
+  "packageManager": "pnpm@11.0.0",
+  "engines": {
+    "node": ">=24"
+  }
+}

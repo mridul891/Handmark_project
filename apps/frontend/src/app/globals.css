@@ -1,0 +1,282 @@
+@import "tailwindcss";
+@tailwind utilities;
+
+@theme {
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+  --font-inter: var(--font-inter);
+
+  --color-accent-1: oklch(0.85 0.08 190);
+  --color-accent-2: oklch(0.92 0.16 100);
+  --color-accent-3: oklch(0.84 0.12 60);
+  --color-accent-4: oklch(0.88 0.06 340);
+  --color-accent-5: oklch(0.78 0.11 250);
+  --color-accent-6: oklch(0.8 0.15 70);
+  --color-accent-7: oklch(0.86 0.16 140);
+
+  --color-light-primary-text: oklch(0.24 0.01 260);
+  --color-light-secondary-text: oklch(0.4 0.01 260);
+  --color-light-disabled-text: oklch(0.68 0.02 260);
+
+  --color-dark-primary-text: oklch(1 0 0);
+  --color-dark-secondary-text: oklch(0.68 0.02 260);
+  --color-dark-disabled-text: oklch(0.52 0.02 260);
+
+  /* --color-primary-lighter: oklch(0.94 0.06 160);
+  --color-primary-light: oklch(0.82 0.12 165);
+  --color-primary: oklch(0.53 0.10 165);
+  --color-primary-dark: oklch(0.46 0.09 170);
+  --color-primary-darker: oklch(0.37 0.07 180);
+  --color-primary-alpha-16: oklch(0.65 0.18 150 / 0.16); */
+
+  --color-primary-lighter: oklch(0.96 0.04 80);
+  --color-primary-light: oklch(0.89 0.1 75);
+  --color-primary: oklch(0.8067 0.146 72.32);
+  --color-primary-dark: oklch(0.65 0.12 65);
+  --color-primary-darker: oklch(0.5 0.09 55);
+  --color-primary-alpha-16: oklch(0.8067 0.146 72.32 / 0.16);
+
+  --color-secondary-lighter: oklch(0.98 0.01 80);
+  --color-secondary-light: oklch(0.95 0.03 78);
+  --color-secondary: oklch(0.9123 0.0536 76.21);
+  --color-secondary-dark: oklch(0.75 0.06 70);
+  --color-secondary-darker: oklch(0.55 0.05 65);
+
+  /* --color-secondary-lighter: oklch(0.91 0.05 260);
+  --color-secondary-light: oklch(0.73 0.13 260);
+  --color-secondary: oklch(0.51 0.22 260);
+  --color-secondary-dark: oklch(0.35 0.18 265);
+  --color-secondary-darker: oklch(0.22 0.13 270); */
+
+  --color-info-lighter: oklch(0.93 0.05 235);
+  --color-info-light: oklch(0.8 0.12 235);
+  --color-info: oklch(0.6 0.17 245);
+  --color-info-dark: oklch(0.41 0.15 255);
+  --color-info-darker: oklch(0.25 0.1 265);
+
+  --color-success-lighter: oklch(0.96 0.05 130);
+  --color-success-light: oklch(0.89 0.15 135);
+  --color-success: oklch(0.79 0.2 135);
+  --color-success-dark: oklch(0.58 0.15 135);
+  --color-success-darker: oklch(0.41 0.1 135);
+  --color-success-alpha-16: oklch(0.79 0.2 135 / 0.16);
+
+  --color-warning-lighter: oklch(0.96 0.05 95);
+  --color-warning-light: oklch(0.9 0.15 95);
+  --color-warning: oklch(0.82 0.18 85);
+  --color-warning-dark: oklch(0.62 0.15 75);
+  --color-warning-darker: oklch(0.44 0.12 65);
+  --color-warning-alpha-16: oklch(0.82 0.18 85 / 0.16);
+
+  --color-error-lighter: oklch(0.87 0.05 20);
+  --color-error-light: oklch(0.65 0.18 20);
+  --color-error: oklch(0.5 0.2 20);
+  --color-error-dark: oklch(0.43 0.18 15);
+  --color-error-darker: oklch(0.35 0.15 10);
+  --color-error-alpha-16: oklch(0.63 0.2 25 / 0.16);
+
+  --color-gray-100: oklch(0.98 0.005 260);
+  --color-gray-200: oklch(0.96 0.007 260);
+  --color-gray-300: oklch(0.9 0.01 260);
+  --color-gray-400: oklch(0.82 0.015 260);
+  --color-gray-500: oklch(0.68 0.02 260);
+  --color-gray-600: oklch(0.52 0.02 260);
+  --color-gray-700: oklch(0.4 0.02 260);
+  --color-gray-800: oklch(0.26 0.02 260);
+  --color-gray-900: oklch(0.2 0.02 260);
+
+  --shadow-light-z-1: 0px 1px 2px 0px oklch(0.68 0.02 260 / 0.12);
+  --shadow-light-z-8: 0px 8px 16px 0px oklch(0.68 0.02 260 / 0.12);
+  --shadow-light-z-12: 0px 12px 24px -4px oklch(0.68 0.02 260 / 0.12);
+  --shadow-light-z-16: 0px 16px 32px -4px oklch(0.68 0.02 260 / 0.12);
+  --shadow-light-z-20: 0px 20px 40px -4px oklch(0.68 0.02 260 / 0.12);
+  --shadow-light-z-24: 0px 24px 48px 0px oklch(0.68 0.02 260 / 0.12);
+
+  --shadow-dark-z-1: 0px 1px 2px 0px oklch(0 0 0 / 0.12);
+  --shadow-dark-z-8: 0px 8px 16px 0px oklch(0 0 0 / 0.12);
+  --shadow-dark-z-12: 0px 12px 24px -4px oklch(0 0 0 / 0.12);
+  --shadow-dark-z-16: 0px 16px 32px -4px oklch(0 0 0 / 0.12);
+  --shadow-dark-z-20: 0px 20px 40px -4px oklch(0 0 0 / 0.12);
+  --shadow-dark-z-24: 0px 24px 48px 0px oklch(0 0 0 / 0.12);
+
+  --shadow-color-primary: 0px 6px 15px 0px oklch(0.53 0.1 165 / 0.16);
+  --shadow-color-secondary: 0px 8px 16px 0px oklch(0.51 0.22 260 / 0.24);
+  --shadow-color-info: 0px 8px 16px 0px oklch(0.6 0.17 245 / 0.24);
+  --shadow-color-success: 0px 8px 16px 0px oklch(0.79 0.2 135 / 0.24);
+  --shadow-color-warning: 0px 8px 16px 0px oklch(0.82 0.18 85 / 0.24);
+  --shadow-color-error: 0px 8px 16px 0px oklch(0.63 0.2 25 / 0.24);
+
+  --radius-5xl: 3rem;
+
+  --animate-fadeInDown: fadeInDown 700ms ease-in-out 0s 1 normal none running;
+
+  --animate-marquee: marquee-animation 20s linear infinite;
+
+  --animate-bounce: bounce 1.4s infinite ease-in-out both;
+
+  @keyframes fadeInDown {
+    0% {
+      opacity: 0;
+      transform: translate3d(0, -100%, 0);
+    }
+
+    100% {
+      opacity: 1;
+      transform: translateZ(0);
+    }
+  }
+
+  @keyframes marquee-animation {
+    from {
+      transform: translateX(0);
+    }
+
+    to {
+      transform: translateX(-100%);
+    }
+  }
+
+  @keyframes bounce {
+    0%,
+    80%,
+    100% {
+      transform: scale(0);
+    }
+
+    40% {
+      transform: scale(1);
+    }
+  }
+}
+
+button {
+  @apply cursor-pointer;
+}
+
+@utility scrollbar-hide {
+  -ms-overflow-style: none;
+  /* IE and Edge */
+  scrollbar-width: none;
+
+  /* Firefox */
+  &::-webkit-scrollbar {
+    display: none;
+    /* Chrome, Safari and Opera */
+  }
+}
+
+@utility custom-scrollbar {
+  &::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background-color: oklch(0.68 0.02 260 / 0.4);
+    border-radius: 10px;
+  }
+
+  &::-webkit-scrollbar-thumb:hover {
+    background-color: oklch(0.68 0.02 260 / 0.6);
+  }
+}
+
+@utility custom-scrollbar-white {
+  &::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background-color: transparent;
+    border-radius: 10px;
+  }
+
+  &:hover::-webkit-scrollbar-thumb {
+    background-color: oklch(0.82 0.12 165);
+  }
+
+  &::-webkit-scrollbar-thumb:hover {
+    background-color: oklch(0.82 0.12 165);
+  }
+}
+
+@utility custom-scrollbar-gray {
+  &::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background-color: transparent;
+    border-radius: 10px;
+  }
+
+  &:hover::-webkit-scrollbar-thumb {
+    background-color: oklch(0.82 0.015 260);
+  }
+
+  &::-webkit-scrollbar-thumb:hover {
+    background-color: oklch(0.68 0.02 260);
+  }
+}
+
+/* React Day Picker Customization */
+.rdp {
+  --rdp-cell-size: 40px;
+  --rdp-accent-color: var(--color-primary);
+  --rdp-background-color: var(--color-primary-lighter);
+  margin: 0;
+}
+
+.rdp-day_selected:not([disabled]),
+.rdp-day_selected:focus:not([disabled]),
+.rdp-day_selected:active:not([disabled]),
+.rdp-day_selected:hover:not([disabled]) {
+  background-color: var(--rdp-accent-color);
+  color: oklch(1 0 0);
+  font-weight: bold;
+}
+
+.rdp-button:hover:not([disabled]):not(.rdp-day_selected) {
+  background-color: var(--color-gray-100);
+  color: oklch(0 0 0);
+}
+
+.rdp-caption_label {
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--color-gray-900);
+}
+
+.rdp-nav_button_previous,
+.rdp-nav_button_next {
+  color: var(--color-gray-700);
+}
+
+.rdp-head_cell {
+  font-weight: 500;
+  color: var(--color-gray-500);
+  font-size: 0.875rem;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none !important;
+  margin: 0 !important;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield !important;
+  appearance: textfield !important;
+}
